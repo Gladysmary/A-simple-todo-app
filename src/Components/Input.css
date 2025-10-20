@@ -1,0 +1,113 @@
+.delete-btn{
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.delete-btn:hover{
+    background-color: #333;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffe6f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.todo-container{
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 64, 128, 0.1);
+    width: 350px;
+    border-top: 6px solid #ff5fa2;
+}
+.todo-container h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #ff5fa2;
+}
+.input-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+input{ 
+    flex: 1;
+    padding: 0.6rem;
+    border: 1.5px solid #cce0ff;
+    border-radius: 0.5rem;
+    outline: none;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+input:focus{ 
+    background-color: #ff5fa2;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+button{
+    padding: 0.5rem 0.8rem;
+    margin-left: 0.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: #ff5fa2;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+button:hover{
+    background-color: #e14f90;
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f4f8ff;
+    padding: 0.6rem, 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #e0ebff;
+}
+li div{
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin-top: 0.4rem;
+}
+li button{
+    margin-left: 0.4rem;
+    font-size: 0.8rem;
+    padding: 0.3rem 0.6rem;
+}
+li button:first-of-type{
+    background-color: #dc3545;
+}
+li button:first-of-type:hover{
+    background-color: #b71c1c;
+}
+li button:last-of-type {
+    background-color: #ff5fa2;
+}
+li button:last-of-type:hover{
+    background-color: #ff5fa2;
+}
+.todo-container button,
+.todo-container  {
+    font-size: 0.9rem;
+}
+.todo-container ul {
+    margin-top: 1rem;
+}
